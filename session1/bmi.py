@@ -22,3 +22,4 @@ if st.button("Calculate BMI"):
 
     greeting = f"{name}, your" if name else "Your"
     st.metric(label=f"{greeting} BMI", value=f"{bmi:.1f}", delta=category)
+    
